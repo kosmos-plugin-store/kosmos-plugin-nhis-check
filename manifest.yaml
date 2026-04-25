@@ -1,0 +1,24 @@
+plugin_id: nhis_check
+version: 0.1.0
+adapter:
+  tool_id: plugin.nhis_check.lookup
+  primitive: lookup
+  module_path: plugin_nhis_check.adapter
+  input_model_ref: plugin_nhis_check.schema:LookupInput
+  source_mode: OPENAPI
+  published_tier_minimum: digital_onepass_level1_aal1
+  nist_aal_hint: AAL1
+  auth_type: api_key
+  auth_level: AAL1
+  pipa_class: non_personal
+  is_personal_data: false
+tier: mock
+mock_source_spec: https://www.nhis.or.kr (no public API; mock per memory feedback_mock_evidence_based)
+processes_pii: false
+pipa_trustee_acknowledgment: null
+slsa_provenance_url: https://github.com/kosmos-plugin-store/kosmos-plugin-nhis-check/releases/download/v0.1.0/nhis_check.intoto.jsonl
+otel_attributes:
+  kosmos.plugin.id: nhis_check
+search_hint_ko: 국민건강보험공단 NHIS 건강검진 결과 조회 mock
+search_hint_en: NHIS health checkup results lookup mock
+permission_layer: 2

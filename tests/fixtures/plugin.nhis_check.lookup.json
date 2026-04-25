@@ -1,0 +1,14 @@
+{
+  "checkup_kind": "general",
+  "year": 2025,
+  "checkup_date_iso": "2025-09-12T10:30:00+09:00",
+  "institution_ko": "MOCK 시청 보건소 (합성값)",
+  "results": [
+    { "item_ko": "혈압 (수축기/이완기)", "value": "118 / 76 mmHg", "judgment_ko": "정상" },
+    { "item_ko": "공복혈당", "value": "92 mg/dL", "judgment_ko": "정상" },
+    { "item_ko": "총 콜레스테롤", "value": "195 mg/dL", "judgment_ko": "정상" },
+    { "item_ko": "체질량지수 (BMI)", "value": "23.4 kg/m²", "judgment_ko": "정상" },
+    { "item_ko": "허리둘레", "value": "82 cm", "judgment_ko": "정상" }
+  ],
+  "overall_judgment_ko": "정상 — 다음 검진은 2년 후 (mock 합성 응답)"
+}
